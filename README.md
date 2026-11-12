@@ -71,4 +71,6 @@
 
 [![Bantumi](https://github-stats-extended.vercel.app/api/pin/?username=PaulaCastillejoBravo-UPM&repo=Bantumi&theme=tokyonight)](https://github.com/PaulaCastillejoBravo-UPM/Bantumi)
 
+[![SaySynSay](https://github-stats-extended.vercel.app/api/pin/?username=PaulaCastillejoBravo-UPM&repo=SaySynSay&theme=tokyonight)](https://github.com/PaulaCastillejoBravo-UPM/SaySynSay)
+
 </div>
