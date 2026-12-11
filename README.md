@@ -73,4 +73,8 @@
 
 [![SaySynSay](https://github-stats-extended.vercel.app/api/pin/?username=PaulaCastillejoBravo-UPM&repo=SaySynSay&theme=tokyonight)](https://github.com/PaulaCastillejoBravo-UPM/SaySynSay)
 
+[![Adivinar colores](https://github-stats-extended.vercel.app/api/pin/?username=PaulaCastillejoBravo-UPM&repo=adivinar-colores&theme=tokyonight)](https://github.com/PaulaCastillejoBravo-UPM/adivinar-colores)
+
+[![Adivinar colores (v2)](https://github-stats-extended.vercel.app/api/pin/?username=PaulaCastillejoBravo-UPM&repo=adivinar-colores_v2&theme=tokyonight)](https://github.com/PaulaCastillejoBravo-UPM/adivinar-colores_v2)
+
 </div>
